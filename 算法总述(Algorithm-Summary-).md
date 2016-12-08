@@ -12,7 +12,8 @@
 4. Microsoft Edge:快速排序
 
 快速排序是不稳定排序，为什么会用在一些主流浏览器？
-***
 这个问题看下[文章](http://efe.baidu.com/blog/talk-about-sort-in-front-end/)
+***
+
 
 ![](http://ww1.sinaimg.cn/large/81b78497jw1emncvtdf1qj20u10afn0r.jpg)(图片转自互联网)
