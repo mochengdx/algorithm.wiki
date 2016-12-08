@@ -5,5 +5,10 @@
 
 * **论稳定性的重要性**：稳定算法在单次排序的时候，意义并不显著，虽然上面提到减少元素交换，其实链表是可以避免这个消耗的，只不过操作比较复杂，其意义显示在基数排序中，即，我们要对多个关键词多次排序，这个时候，就一定要使用稳定算法.
 简单的说就是：复杂对象的排序就一定要用稳定排序
+* **JavaScript各浏览器Array Sort实现**
+1.Chrome(V8) ：快速排序
+2.Firefox(SpiderMoney):归并排序
+3.Safari:归并排序
+4.Microsoft Edge:快速排序
 
 ![](http://ww1.sinaimg.cn/large/81b78497jw1emncvtdf1qj20u10afn0r.jpg)(图片转自互联网)
